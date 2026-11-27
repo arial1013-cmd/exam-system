@@ -1,0 +1,348 @@
+{
+ "examInfo": {
+  "year": "113",
+  "subject": "數學B",
+  "code": "A3204",
+  "group": "大學組第一類組",
+  "title": "113學年度身心障礙學生升學大專校院甄試 數學B",
+  "pointsPerQuestion": 5
+ },
+ "questions": [
+  {
+   "id": 1,
+   "text": "設矩陣 <i>A</i> = <span class='matrix'><span class='bracket'>[</span><span class='mgrid c2'><span>1</span><span>1</span><span>0</span><span>2</span></span><span class='bracket'>]</span></span>、<i>B</i> = <span class='matrix'><span class='bracket'>[</span><span class='mgrid c2'><span>2</span><span>0</span><span>0</span><span>1</span></span><span class='bracket'>]</span></span>。試求矩陣 <i>AB</i> − <i>BA</i>。",
+   "options": {
+    "A": "<span class='matrix'><span class='bracket'>[</span><span class='mgrid c2'><span>0</span><span>−1</span><span>0</span><span>0</span></span><span class='bracket'>]</span></span>",
+    "B": "<span class='matrix'><span class='bracket'>[</span><span class='mgrid c2'><span>0</span><span>0</span><span>0</span><span>0</span></span><span class='bracket'>]</span></span>",
+    "C": "<span class='matrix'><span class='bracket'>[</span><span class='mgrid c2'><span>0</span><span>1</span><span>0</span><span>0</span></span><span class='bracket'>]</span></span>",
+    "D": "<span class='matrix'><span class='bracket'>[</span><span class='mgrid c2'><span>0</span><span>2</span><span>0</span><span>0</span></span><span class='bracket'>]</span></span>"
+   },
+   "answer": "A",
+   "steps": [
+    "AB = [[1,1],[0,2]]·[[2,0],[0,1]] = [[2,1],[0,2]]；BA = [[2,0],[0,1]]·[[1,1],[0,2]] = [[2,2],[0,2]]。",
+    "AB − BA = [[0,−1],[0,0]]。"
+   ],
+   "final": "答案：(A) [0−100]"
+  },
+  {
+   "id": 2,
+   "text": "已知實數數列 ⟨<i>a</i><sub><i>n</i></sub>⟩ 滿足 <i>a</i><sub><i>n</i>+1</sub> = 1 + <i>r</i><i>a</i><sub><i>n</i></sub>，其中 <i>r</i> &gt; 0 且 <i>a</i><sub>1</sub> = 1。試問 <i>a</i><sub>5</sub> 等於下列哪個選項？",
+   "options": {
+    "A": "(1 + <i>r</i>)<sup>4</sup>",
+    "B": "(1 + <i>r</i>)<sup>5</sup>",
+    "C": "1 + <i>r</i> + <i>r</i><sup>2</sup> + <i>r</i><sup>3</sup> + <i>r</i><sup>4</sup>",
+    "D": "1 + <i>r</i> + <i>r</i><sup>2</sup> + <i>r</i><sup>3</sup> + <i>r</i><sup>4</sup> + <i>r</i><sup>5</sup>"
+   },
+   "answer": "C",
+   "steps": [
+    "a₂ = 1 + r·a₁ = 1 + r；a₃ = 1 + r(1+r) = 1 + r + r²；a₄ = 1 + r + r² + r³。",
+    "a₅ = 1 + r·a₄ = 1 + r + r² + r³ + r⁴。"
+   ],
+   "final": "答案：(C) 1 + r + r2 + r3 + r4"
+  },
+  {
+   "id": 3,
+   "text": "已知多項式 <i>f</i>(<i>x</i>) = 2<i>x</i><sup>3</sup> − 12<i>x</i><sup>2</sup> + 25<i>x</i> − 23。試求 <i>y</i> = <i>f</i>(<i>x</i>) 圖形的對稱中心的 <i>x</i> 坐標。",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "6"
+   },
+   "answer": "A",
+   "steps": [
+    "三次函數 f(x) = ax³ + bx² + cx + d 圖形的對稱中心，x 坐標為 −b/(3a)。",
+    "a = 2、b = −12，x = 12/(3×2) = 2。"
+   ],
+   "final": "答案：(A) 2"
+  },
+  {
+   "id": 4,
+   "text": "不透明的袋中裝有 5 個紅球、3 個白球，每個球被抽中的機率都相等。今從袋中一次抽出 3 個球，試求抽出的紅球個數多於白球個數的機率。",
+   "options": {
+    "A": "<span class='frac small'><span class='num'>1</span><span class='den'>2</span></span>",
+    "B": "<span class='frac small'><span class='num'>5</span><span class='den'>7</span></span>",
+    "C": "<span class='frac small'><span class='num'>5</span><span class='den'>28</span></span>",
+    "D": "<span class='frac small'><span class='num'>15</span><span class='den'>28</span></span>"
+   },
+   "answer": "B",
+   "steps": [
+    "總取法 C(8,3) = 56。紅球個數多於白球，即紅球 ≥ 2：",
+    "3 紅：C(5,3) = 10；2 紅 1 白：C(5,2)·C(3,1) = 10×3 = 30。",
+    "機率 = (10 + 30)/56 = 40/56 = 5/7。"
+   ],
+   "final": "答案：(B) 57"
+  },
+  {
+   "id": 5,
+   "text": "試求 log<sub><span class='frac small'><span class='num'>1</span><span class='den'>2</span></span></sub> 8 + log<sub>2</sub> √<span style='border-top:1px solid;padding:0 1px'>2</span> + log<sub>16</sub> 4 + log<sub>2</sub> 16 + log<sub>4</sub> <span class='frac small'><span class='num'>1</span><span class='den'>4</span></span> 的值。",
+   "options": {
+    "A": "0",
+    "B": "<span class='frac small'><span class='num'>1</span><span class='den'>4</span></span>",
+    "C": "<span class='frac small'><span class='num'>1</span><span class='den'>2</span></span>",
+    "D": "1"
+   },
+   "answer": "D",
+   "steps": [
+    "log_{1/2}8 = −3；log₂√2 = 1/2；log₁₆4 = 1/2；log₂16 = 4；log₄(1/4) = −1。",
+    "總和 = −3 + 1/2 + 1/2 + 4 − 1 = 1。"
+   ],
+   "final": "答案：(D) 1"
+  },
+  {
+   "id": 6,
+   "text": "坐標平面上有一圓 <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> + 4<i>x</i> − 6<i>y</i> − 8 = 0。試選出正確的選項。",
+   "options": {
+    "A": "圓心在第二象限且 (0,0) 在此圓的內部",
+    "B": "圓心在第四象限且 (0,0) 在此圓的內部",
+    "C": "圓心在第二象限且 (0,0) 在此圓的外部",
+    "D": "圓心在第四象限且 (0,0) 在此圓的外部"
+   },
+   "answer": "A",
+   "steps": [
+    "配方：(x+2)² + (y−3)² = 21，圓心 (−2, 3) 在第二象限，半徑 √21。",
+    "原點到圓心的距離² = 4 + 9 = 13 < 21，所以 (0,0) 在圓內部。"
+   ],
+   "final": "答案：(A) 圓心在第二象限且 (0,0) 在此圓的內部"
+  },
+  {
+   "id": 7,
+   "text": "試問滿足絕對值不等式 |√<span style='border-top:1px solid;padding:0 1px'>2</span><i>x</i> − √<span style='border-top:1px solid;padding:0 1px'>18</span>| ≤ √<span style='border-top:1px solid;padding:0 1px'>210</span> 的整數 <i>x</i> 有幾個？",
+   "options": {
+    "A": "19",
+    "B": "20",
+    "C": "21",
+    "D": "22"
+   },
+   "answer": "C",
+   "steps": [
+    "|√2x − √18| = |√2x − 3√2| = √2|x − 3| ≤ √210，所以 |x − 3| ≤ √105 ≈ 10.25。",
+    "−7.25 ≤ x ≤ 13.25，整數 x 為 −7, −6, …, 13，共 21 個。"
+   ],
+   "final": "答案：(C) 21"
+  },
+  {
+   "id": 8,
+   "text": "平面上有三角形 <i>ABC</i>，其中 <span style='text-decoration:overline'><i>AB</i></span> = <span style='text-decoration:overline'><i>BC</i></span> = 4、<span style='text-decoration:overline'><i>AC</i></span> = 2√<span style='border-top:1px solid;padding:0 1px'>2</span>。已知 <i>D</i> 為 <span style='text-decoration:overline'><i>BC</i></span> 上一點，且 <span style='text-decoration:overline'><i>BD</i></span> = 3，試求 <span style='text-decoration:overline'><i>AD</i></span> 的長度。",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "√<span style='border-top:1px solid;padding:0 1px'>2</span>",
+    "D": "√<span style='border-top:1px solid;padding:0 1px'>7</span>"
+   },
+   "answer": "D",
+   "steps": [
+    "在 △ABC 中，cos B = (AB² + BC² − AC²)/(2·AB·BC) = (16 + 16 − 8)/(2×4×4) = 24/32 = 3/4。",
+    "在 △ABD 中，AD² = AB² + BD² − 2·AB·BD·cos B = 16 + 9 − 2×4×3×(3/4) = 25 − 18 = 7。",
+    "AD = √7。"
+   ],
+   "final": "答案：(D) √7"
+  },
+  {
+   "id": 9,
+   "text": "已知 <i>f</i>(<i>x</i>) 與 <i>g</i>(<i>x</i>) 均為三次實係數多項式且滿足<span class=\"eqblock\" style=\"text-align:center\"><i>f</i>(<i>x</i>) + <i>g</i>(<i>x</i>) = (<i>x</i> − 2)[<i>f</i>(<i>x</i>) − <i>g</i>(<i>x</i>)]，</span>試問下列哪個選項必為 <i>g</i>(<i>x</i>) 的因式？",
+   "options": {
+    "A": "<i>x</i>",
+    "B": "<i>x</i> − 1",
+    "C": "<i>x</i> − 2",
+    "D": "<i>x</i> − 3"
+   },
+   "answer": "D",
+   "steps": [
+    "展開：f + g = (x−2)f − (x−2)g，移項整理：(3 − x)f(x) + (x − 1)g(x) = 0，即 (x − 1)g(x) = (x − 3)f(x)。",
+    "右邊含因式 (x − 3)，所以 (x − 3) 整除 (x − 1)g(x)。因為 x − 3 與 x − 1 互質，所以 (x − 3) 必整除 g(x)。",
+    "（同理 (x − 1) 必整除 f(x)，但不一定整除 g(x)。）"
+   ],
+   "final": "答案：(D) x − 3"
+  },
+  {
+   "id": 10,
+   "text": "已知 2<sup><i>a</i></sup> = 3 與 3<sup><i>b</i></sup> = 6，試問 <i>a</i>、<i>b</i> 滿足下列哪一個關係式？",
+   "options": {
+    "A": "<i>b</i> = 2<i>a</i>",
+    "B": "<i>b</i> = <i>a</i> + 1",
+    "C": "<i>a</i><i>b</i> = <i>a</i> + 1",
+    "D": "<i>a</i><i>b</i> = 2"
+   },
+   "answer": "C",
+   "steps": [
+    "由 2^a = 3 得 a = log₂3；由 3^b = 6 得 b = log₃6。",
+    "ab = log₂3 · log₃6 = log₂6 = log₂2 + log₂3 = 1 + a，即 ab = a + 1。"
+   ],
+   "final": "答案：(C) ab = a + 1"
+  },
+  {
+   "id": 11,
+   "text": "今有甲、乙、丙、丁四組數據，分列如下：<br>甲：10、50、80、100<br>乙：10、60、70、100<br>丙：10、50、90、100<br>丁：10、60、80、100<br>試問這四組數據中，哪一組的標準差最小？<br>【註：標準差 = √<span style=\"border-top:1px solid;padding:0 1px\"><span class='frac small'><span class='num'>1</span><span class='den'><i>n</i></span></span>[(<i>x</i><sub>1</sub> − <i>μ</i><sub><i>X</i></sub>)<sup>2</sup> + (<i>x</i><sub>2</sub> − <i>μ</i><sub><i>X</i></sub>)<sup>2</sup> + ⋯ + (<i>x</i><sub>n</sub> − <i>μ</i><sub><i>X</i></sub>)<sup>2</sup>]</span>，其中 <i>μ</i><sub><i>X</i></sub> 為 <i>x</i><sub>1</sub>,<i>x</i><sub>2</sub>,⋯,<i>x</i><sub><i>n</i></sub> 的算術平均數】",
+   "options": {
+    "A": "甲",
+    "B": "乙",
+    "C": "丙",
+    "D": "丁"
+   },
+   "answer": "B",
+   "steps": [
+    "四組的平均數：甲 60、乙 60、丙 62.5、丁 62.5。",
+    "各組偏差平方和：甲 = 2500+100+400+1600 = 4600；乙 = 2500+0+100+1600 = 4200；丙 = 2756.25+156.25+756.25+1406.25 = 5075；丁 = 2756.25+6.25+306.25+1406.25 = 4475。",
+    "n 都是 4，偏差平方和最小的是乙，所以標準差最小的是乙。"
+   ],
+   "final": "答案：(B) 乙"
+  },
+  {
+   "id": 12,
+   "text": "平面上有三角形 <i>ABC</i>，已知向量 <span style='position:relative;display:inline-block'><i>BD</i><span style='position:absolute;left:0;right:0;top:-.62em;text-align:center;font-size:.75em;line-height:1'>→</span></span> = <span class='frac small'><span class='num'>−1</span><span class='den'>2</span></span> <span style='position:relative;display:inline-block'><i>BA</i><span style='position:absolute;left:0;right:0;top:-.62em;text-align:center;font-size:.75em;line-height:1'>→</span></span> + <span class='frac small'><span class='num'>1</span><span class='den'>4</span></span> <span style='position:relative;display:inline-block'><i>BC</i><span style='position:absolute;left:0;right:0;top:-.62em;text-align:center;font-size:.75em;line-height:1'>→</span></span>，下列選項有關 <i>D</i> 的位置，試選出正確的選項。",
+   "options": {
+    "A": "<i>D</i> 點在三角形 <i>ABC</i> 的內部",
+    "B": "<i>D</i> 點在三角形 <i>ABC</i> 的外部，且在角 <i>A</i> 的內部",
+    "C": "<i>D</i> 點在三角形 <i>ABC</i> 的外部，且在角 <i>B</i> 的內部",
+    "D": "<i>D</i> 點在三角形 <i>ABC</i> 的外部，且在角 <i>C</i> 的內部"
+   },
+   "answer": "B",
+   "steps": [
+    "以 B 為原點，BD = −(1/2)BA + (1/4)BC，改用重心坐標（A、B、C 的權重）：A：−1/2；C：1/4；B：1 − (−1/2) − 1/4 = 5/4。",
+    "權重和為 1，只有 A 的權重為負，B、C 為正，所以 D 在三角形外，且在 BC 的另一側（A 的對側）。",
+    "這個區域位於 ∠A 的內部（BC 以外、AB 與 AC 兩射線夾角內），所以 D 在三角形外部且在角 A 的內部。"
+   ],
+   "final": "答案：(B) D 點在三角形 ABC 的外部，且在角 A 的內部"
+  },
+  {
+   "id": 13,
+   "text": "坐標空間中有四點 <i>A</i>(1,4,2)、<i>B</i>(−2,2,−4)、<i>C</i>(5,−3,3)、<i>D</i>(−4,0,−5)，投影到 <i>yz</i> 平面後的投影點分別為 <i>A</i>′、<i>B</i>′、<i>C</i>′、<i>D</i>′。設 <i>O</i> 為原點，試問這四條線段 <span style='text-decoration:overline'><i>OA′</i></span>、<span style='text-decoration:overline'><i>OB′</i></span>、<span style='text-decoration:overline'><i>OC′</i></span>、<span style='text-decoration:overline'><i>OD′</i></span>，哪一條長度最短？",
+   "options": {
+    "A": "<span style='text-decoration:overline'><i>OA′</i></span>",
+    "B": "<span style='text-decoration:overline'><i>OB′</i></span>",
+    "C": "<span style='text-decoration:overline'><i>OC′</i></span>",
+    "D": "<span style='text-decoration:overline'><i>OD′</i></span>"
+   },
+   "answer": "C",
+   "steps": [
+    "投影到 yz 平面，就是 x 坐標變 0：A′(0,4,2)、B′(0,2,−4)、C′(0,−3,3)、D′(0,0,−5)。",
+    "OA′² = 16+4 = 20；OB′² = 4+16 = 20；OC′² = 9+9 = 18；OD′² = 25。",
+    "最短的是 OC′。"
+   ],
+   "final": "答案：(C) OC′"
+  },
+  {
+   "id": 14,
+   "text": "設 <i>f</i>(<i>x</i>) = sin(<span class='frac small'><span class='num'>5</span><span class='den'>2</span></span><i>π</i><i>x</i>)，其中 <i>π</i> 為圓周率，試選出與 <i>f</i>(<span class='frac small'><span class='num'>63</span><span class='den'>5</span></span>) 的值相等的選項。",
+   "options": {
+    "A": "<i>f</i>(0)",
+    "B": "<i>f</i>(1)",
+    "C": "<i>f</i>(7)",
+    "D": "<i>f</i>(10)"
+   },
+   "answer": "C",
+   "steps": [
+    "f(63/5) = sin((5π/2)·(63/5)) = sin(63π/2) = sin(31π + π/2)。31 是奇數，加上奇數倍的 π，正弦變號：sin(31π + π/2) = −sin(π/2) = −1。",
+    "f(0) = 0；f(1) = sin(5π/2) = 1；f(7) = sin(35π/2) = sin(17π + π/2) = −1；f(10) = sin(25π) = 0。",
+    "與 f(63/5) = −1 相等的是 f(7)。"
+   ],
+   "final": "答案：(C) f(7)"
+  },
+  {
+   "id": 15,
+   "text": "甲、乙、丙、丁、戊、己六個人要排成一列進場，甲乙要相鄰，丁要排在甲跟丙中間，但丁與甲、丙不一定要相鄰。試問有幾種排列方式？",
+   "options": {
+    "A": "40",
+    "B": "80",
+    "C": "240",
+    "D": "480"
+   },
+   "answer": "B",
+   "steps": [
+    "把甲乙綁成一個單位 X，X 內部有「甲乙」「乙甲」2 種排法。",
+    "先排 X、丙、丁、戊、己五個單位：5! = 120 種。丁不在 X 內，所以「丁在甲、丙之間」就是「丁在 X 與丙之間」。X、丁、丙三者的相對順序有 6 種，丁在中間的有 2 種（X丁丙、丙丁X），所以符合的單位排法 = 120 × 2/6 = 40 種。",
+    "再乘以 X 內部的 2 種排法：40 × 2 = 80 種。"
+   ],
+   "final": "答案：(B) 80"
+  },
+  {
+   "id": 16,
+   "text": "坐標平面上，設直線 <i>x</i> + <i>y</i> = 1、2<i>x</i> − 3<i>y</i> = 4、3<i>x</i> − 2<i>y</i> = −4 所圍的三角形區域為 Γ。試問下列哪一個點落在 Γ 的內部？",
+   "options": {
+    "A": "(1,1)",
+    "B": "(1,−1)",
+    "C": "(−1,1)",
+    "D": "(−1,−1)"
+   },
+   "answer": "D",
+   "steps": [
+    "解三線交點：x+y=1 與 2x−3y=4 → (7/5, −2/5)；x+y=1 與 3x−2y=−4 → (−2/5, 7/5)；2x−3y=4 與 3x−2y=−4 → (−4, −4)。",
+    "三角形內部同時滿足：x + y < 1（與頂點 (−4,−4) 同側）、2x − 3y < 4（與頂點 (−2/5, 7/5) 同側）、3x − 2y > −4（與頂點 (7/5, −2/5) 同側）。",
+    "(1,1)：x+y = 2 > 1，不合；(1,−1)：2x−3y = 5 > 4，不合；(−1,1)：3x−2y = −5 < −4，不合；(−1,−1)：−2 < 1、1 < 4、−1 > −4，三條都符合。"
+   ],
+   "final": "答案：(D) (−1,−1)"
+  },
+  {
+   "id": 17,
+   "text": "某甲有五張圖卡，一張是邊長為 6 與 8 的長方形圖卡；有兩張是邊長為 6、7、7 的等腰三角形圖卡；最後兩張是邊長為 8、7、7 的等腰三角形圖卡。今某甲將這五張圖卡組合成以長方形圖卡為底面的四角錐。試求此四角錐的高。",
+   "options": {
+    "A": "2√<span style='border-top:1px solid;padding:0 1px'>6</span>",
+    "B": "2√<span style='border-top:1px solid;padding:0 1px'>3</span>",
+    "C": "3√<span style='border-top:1px solid;padding:0 1px'>2</span>",
+    "D": "4√<span style='border-top:1px solid;padding:0 1px'>6</span>"
+   },
+   "answer": "A",
+   "steps": [
+    "五張圖卡組成以 6×8 長方形為底的四角錐，四個側面為三角形：邊長 6、7、7 的兩張（底邊 6）與邊長 8、7、7 的兩張（底邊 8）。所以四條側稜長都是 7。",
+    "頂點到底面四個頂點等距，所以頂點在底面中心的正上方。長方形對角線 = √(36+64) = 10，外接圓半徑 = 5。",
+    "高 = √(7² − 5²) = √24 = 2√6。"
+   ],
+   "final": "答案：(A) 2√6"
+  },
+  {
+   "id": 18,
+   "text": "過年時爸爸準備 6 個裝有壓歲錢的紅包，其中 1 個紅包裝 3000 元，2 個各裝 1200 元，3 個各裝 600 元，每個紅包被抽中的機率均相等。哥哥先抽出 1 個紅包，並告訴弟弟：「我沒有抽中 3000 元」。接下來輪到弟弟抽取 1 個紅包，試求此時弟弟得到壓歲錢的期望值。",
+   "options": {
+    "A": "1060元",
+    "B": "1200元",
+    "C": "1248元",
+    "D": "1272元"
+   },
+   "answer": "D",
+   "steps": [
+    "哥哥沒抽到 3000 元，所以哥哥抽到的是 5 個非 3000 元紅包之一（1200 元兩個、600 元三個）。",
+    "哥哥抽到 1200 元（機率 2/5）：剩下 3000、1200、600、600、600，平均 6000/5 = 1200；哥哥抽到 600 元（機率 3/5）：剩下 3000、1200、1200、600、600，平均 6600/5 = 1320。",
+    "期望值 = (2/5)×1200 + (3/5)×1320 = 480 + 792 = 1272 元。"
+   ],
+   "final": "答案：(D) 1272元"
+  },
+  {
+   "id": 19,
+   "text": "平面上有一個三角形 <i>ABC</i>，其外接圓半徑為 7√<span style='border-top:1px solid;padding:0 1px'>3</span> 且圓心在三角形 <i>ABC</i> 的內部。已知 <span style='text-decoration:overline'><i>AB</i></span> = 24、<span style='text-decoration:overline'><i>BC</i></span> = 21，試求三角形 <i>ABC</i> 的面積。",
+   "options": {
+    "A": "54√<span style='border-top:1px solid;padding:0 1px'>3</span>",
+    "B": "90√<span style='border-top:1px solid;padding:0 1px'>3</span>",
+    "C": "108√<span style='border-top:1px solid;padding:0 1px'>3</span>",
+    "D": "180√<span style='border-top:1px solid;padding:0 1px'>3</span>"
+   },
+   "answer": "B",
+   "steps": [
+    "由正弦定理：a/sin A = 2R，BC = a = 21，2R = 14√3，所以 sin A = 21/(14√3) = √3/2。圓心在內部，三角形為銳角三角形，所以 A = 60°。",
+    "AB = c = 24：sin C = 24/(14√3) = 4√3/7，C 為銳角，cos C = 1/7。",
+    "sin B = sin(A + C) = sin A cos C + cos A sin C = (√3/2)(1/7) + (1/2)(4√3/7) = 5√3/14。",
+    "面積 = (1/2)·a·c·sin B = (1/2)(21)(24)(5√3/14) = 90√3。"
+   ],
+   "final": "答案：(B) 90√3"
+  },
+  {
+   "id": 20,
+   "text": "某班有 <i>A</i>、<i>B</i>、<i>C</i>、<i>D</i>、<i>E</i>、<i>F</i>、<i>G</i>、<i>H</i>、<i>I</i> 等 9 個人，要分組進行報告，每一組最多 4 人，最少 2 人，例如 <i>ABC</i> 在同一組、<i>DEF</i> 在同一組、<i>GHI</i> 在同一組是一種可能的分組；<i>ABCD</i> 在同一組，<i>EFG</i> 在同一組，<i>HI</i> 在同一組也是一種可能的分組。試問有多少種可能的分組？",
+   "options": {
+    "A": "2800",
+    "B": "2940",
+    "C": "4200",
+    "D": "8820"
+   },
+   "answer": "A",
+   "steps": [
+    "每組 2～4 人，9 人分組，可能的人數組合為 (3,3,3)、(4,3,2)、(3,2,2,2)。",
+    "(3,3,3)：9!/(3!³·3!) = 280。",
+    "(4,3,2)：9!/(4!·3!·2!) = 1260。",
+    "(3,2,2,2)：9!/(3!·(2!)³·3!) = 1260（三個 2 人組彼此無差別，所以除以 3!）。",
+    "總數 = 280 + 1260 + 1260 = 2800。"
+   ],
+   "final": "答案：(A) 2800"
+  }
+ ]
+}

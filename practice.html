@@ -124,6 +124,8 @@ function gradable(data){ return data.questions.filter(function(q){ return qType(
 function sortedLetters(str){ return str.split('').sort().join(''); }
 function ansText(q){
   if(qType(q) === 'fill') return fillAnsText(q);
+  if(q.noStandard) return '無標準答案（大考中心公布此題一律給分）';
+  if(q.accept) return q.accept.split('').map(function(c){ return '(' + c + ')'; }).join(' 或 ');
   return q.answer.split('').map(function(c){ return '(' + c + ')'; }).join('');
 }
 function objLabel(data){ return data.questions.some(function(q){ return qType(q) === 'fill'; }) ? '選擇（填）題' : '選擇題'; }
@@ -250,7 +252,7 @@ function pick(qid, label){
   }
   if(progress.mode === 'immediate'){
     if(progress.answers[qid]) return;
-    progress.answers[qid] = { selected: label, correct: (label === q.answer) };
+    progress.answers[qid] = { selected: label, correct: singleOk(q, label) };
     saveProgress();
     applyRevealUI(q);
   }else{
@@ -286,8 +288,8 @@ function applyRevealUI(q){
   const card = document.getElementById('p' + q.id);
   const a = progress.answers[q.id];
   const set = a && a.selected ? a.selected.split('') : [];
-  const right = q.answer.split('');
-  const correct = !!a && sortedLetters(a.selected) === sortedLetters(q.answer);
+  const right = answerLetters(q).split('');
+  const correct = !!a && (qType(q) === 'multi' ? sortedLetters(a.selected) === sortedLetters(q.answer) : singleOk(q, a.selected));
   card.classList.add(correct ? 'correct' : 'wrong');
 
   card.querySelectorAll('.poption').forEach(function(opt){
@@ -295,7 +297,7 @@ function applyRevealUI(q){
     opt.onclick = null;
     opt.classList.remove('selected','correct-pick','wrong-pick','reveal-correct');
     const picked = set.indexOf(label) >= 0, isRight = right.indexOf(label) >= 0;
-    if(picked && isRight) opt.classList.add('correct-pick');
+    if(picked && (isRight || q.noStandard)) opt.classList.add('correct-pick');
     else if(picked && !isRight) opt.classList.add('wrong-pick');
     else if(!picked && isRight) opt.classList.add('reveal-correct');
   });
@@ -305,7 +307,7 @@ function applyRevealUI(q){
   const resultEl = document.getElementById('result' + q.id);
   resultEl.classList.remove('right','wrong');
   resultEl.classList.add('show', correct ? 'right' : 'wrong');
-  resultEl.textContent = correct ? '答對了！' : ('答錯了，正確答案是 ' + ansText(q) + partialNote(q, examData, a.selected));
+  resultEl.textContent = correct ? (q.noStandard ? '本題大考中心公布無標準答案，一律給分。' : '答對了！') : ('答錯了，正確答案是 ' + ansText(q) + partialNote(q, examData, a.selected));
   document.getElementById('sol' + q.id).classList.add('show');
 }
 
@@ -367,7 +369,7 @@ function revealUnanswered(q){
   document.getElementById('sol' + q.id).classList.add('show');
   card.querySelectorAll('.poption').forEach(function(opt){
     opt.onclick = null;
-    if(q.answer.indexOf(opt.getAttribute('data-label')) >= 0 && qType(q) !== 'fill') opt.classList.add('reveal-correct');
+    if(answerLetters(q).indexOf(opt.getAttribute('data-label')) >= 0 && qType(q) !== 'fill') opt.classList.add('reveal-correct');
   });
   card.querySelectorAll('.fill-input').forEach(function(i){ i.disabled = true; });
 }
@@ -414,7 +416,7 @@ function submitExam(){
     const a = progress.answers[q.id];
     if(a){
       a.confirmed = true;
-      a.correct = (qType(q) === 'fill') ? fillOk(q, a.vals) : (a.selected === sortedLetters(q.answer));
+      a.correct = (qType(q) === 'fill') ? fillOk(q, a.vals) : (qType(q) === 'multi' ? (a.selected === sortedLetters(q.answer)) : singleOk(q, a.selected));
     }
   });
   progress.submitted = true;

@@ -1,0 +1,416 @@
+{
+ "examInfo": {
+  "year": "113",
+  "subject": "英文",
+  "code": "A2202",
+  "group": "大學組第一、二、三、四類組",
+  "title": "113學年度身心障礙學生升學大專校院甄試 英文",
+  "pointsPerQuestion": 4
+ },
+ "questions": [
+  {
+   "id": 1,
+   "text": "Heavy rain ______ the start of that baseball game by one hour.",
+   "options": {
+    "A": "cancelled",
+    "B": "scheduled",
+    "C": "delayed",
+    "D": "removed"
+   },
+   "answer": "C",
+   "steps": [
+    "「delay A by B」＝使A延遲B的時間。大雨使比賽開始時間延後一小時，用 delayed。cancelled（取消）與「延後一小時」矛盾；scheduled（排定）、removed（移除）語意不合。"
+   ],
+   "final": "答案：(C) delayed"
+  },
+  {
+   "id": 2,
+   "text": "Our health is ______ in part by what we eat and how much exercise we do.",
+   "options": {
+    "A": "awarded",
+    "B": "determined",
+    "C": "summarized",
+    "D": "observed"
+   },
+   "answer": "B",
+   "steps": [
+    "「be determined by...」＝由……決定。健康有一部分取決於飲食與運動量，用 determined。awarded（頒發）、summarized（總結）、observed（觀察）都不符語意。"
+   ],
+   "final": "答案：(B) determined"
+  },
+  {
+   "id": 3,
+   "text": "We have made a ______ to the police about the smoke from a nearby restaurant.",
+   "options": {
+    "A": "complaint",
+    "B": "discount",
+    "C": "remark",
+    "D": "fortune"
+   },
+   "answer": "A",
+   "steps": [
+    "make a complaint to the police about...＝就……向警方投訴。complaint（投訴）搭配 make 為慣用；discount（折扣）、remark（評論）、fortune（財富）語意不合。"
+   ],
+   "final": "答案：(A) complaint"
+  },
+  {
+   "id": 4,
+   "text": "After the accident, the company is taking new steps to ______ the safety of its employees at work.",
+   "options": {
+    "A": "advise",
+    "B": "resist",
+    "C": "withdraw",
+    "D": "ensure"
+   },
+   "answer": "D",
+   "steps": [
+    "為了「確保」員工工作安全而採取新措施，用 ensure（確保）。advise（建議）、resist（抵抗）、withdraw（撤回）都不符。"
+   ],
+   "final": "答案：(D) ensure"
+  },
+  {
+   "id": 5,
+   "text": "Maria Curie was honored with two Nobel Prizes for her great ______ as a researcher in both physics and chemistry.",
+   "options": {
+    "A": "exposures",
+    "B": "accomplishments",
+    "C": "constructions",
+    "D": "landmarks"
+   },
+   "answer": "B",
+   "steps": [
+    "因其身為研究者的偉大「成就」而獲獎，用 accomplishments。exposures（暴露）、constructions（建築物）、landmarks（地標）皆不合。"
+   ],
+   "final": "答案：(B) accomplishments"
+  },
+  {
+   "id": 6,
+   "text": "The audience in Jay Chou’s concerts was composed ______ of young people. You could hardly see middle-aged and old adults there.",
+   "options": {
+    "A": "nearly",
+    "B": "largely",
+    "C": "perfectly",
+    "D": "barely"
+   },
+   "answer": "B",
+   "steps": [
+    "be composed largely of...＝主要由……組成。後句「很難看到中老年人」呼應「主要是年輕人」，用 largely。nearly（幾乎）修飾 composed of 語意不佳；perfectly（完美地）、barely（幾乎不）不合。"
+   ],
+   "final": "答案：(B) largely"
+  },
+  {
+   "id": 7,
+   "text": "Genetically modified crops are ______ for their low production costs and high productivity. They may thus be a tool to reduce world hunger.",
+   "options": {
+    "A": "advocated",
+    "B": "enclosed",
+    "C": "consulted",
+    "D": "negotiated"
+   },
+   "answer": "A",
+   "steps": [
+    "be advocated for...＝因……而受到提倡；後句說「它們可能因此成為減少世界飢餓的工具」，與「受到提倡」語意相符。enclosed（隨信附上）、consulted（諮詢）、negotiated（協商）不合。"
+   ],
+   "final": "答案：(A) advocated"
+  },
+  {
+   "id": 8,
+   "text": "The first three bomb alerts were ______ alarms, but the fourth was real.",
+   "options": {
+    "A": "wrong",
+    "B": "bitter",
+    "C": "false",
+    "D": "silent"
+   },
+   "answer": "C",
+   "steps": [
+    "前三次警報是「假」警報，第四次才是真的，用 false alarms（誤報、虛驚一場），為固定搭配。wrong 雖有「錯誤」之意，但表示「誤報」的慣用說法是 false alarm；bitter（苦的）、silent（無聲的）語意不合。"
+   ],
+   "final": "答案：(C) false"
+  },
+  {
+   "id": 9,
+   "text": "Bird flu killed thousands of chickens in this country. A ______ of eggs in the near future is a real possibility.",
+   "options": {
+    "A": "vacancy",
+    "B": "distribution",
+    "C": "formula",
+    "D": "shortage"
+   },
+   "answer": "D",
+   "steps": [
+    "禽流感殺死數千隻雞，所以近期可能出現蛋的「短缺」，用 shortage。vacancy（空缺）、distribution（分配）、formula（公式）不合。"
+   ],
+   "final": "答案：(D) shortage"
+  },
+  {
+   "id": 10,
+   "text": "This old temple is still structurally ______. It could stand another five hundred years.",
+   "options": {
+    "A": "sound",
+    "B": "valuable",
+    "C": "suitable",
+    "D": "confident"
+   },
+   "answer": "A",
+   "steps": [
+    "structurally sound＝結構穩固。後句「還能再屹立五百年」說明結構穩固，用 sound。valuable（有價值）、suitable（適合）、confident（有信心）不能形容結構。"
+   ],
+   "final": "答案：(A) sound"
+  },
+  {
+   "id": 11,
+   "text": "（空格 11）請選出最適當的選項。",
+   "options": {
+    "A": "process",
+    "B": "processed",
+    "C": "processing",
+    "D": "processes"
+   },
+   "answer": "B",
+   "steps": [
+    "dissatisfied with ____ foods：空格修飾名詞 foods，且食物是「被加工」的，用過去分詞 processed（加工過的）。process/processes 為名詞或動詞，processing 為主動意涵，皆不合。"
+   ],
+   "final": "答案：(B) processed",
+   "passageId": "p11_15"
+  },
+  {
+   "id": 12,
+   "text": "（空格 12）請選出最適當的選項。",
+   "options": {
+    "A": "although",
+    "B": "because",
+    "C": "while",
+    "D": "till"
+   },
+   "answer": "B",
+   "steps": [
+    "空格前說用當地有機農場的農產品，空格後說「它更美味新鮮」，是原因，用 because。although（雖然）、while（當……）、till（直到）語意不通。"
+   ],
+   "final": "答案：(B) because",
+   "passageId": "p11_15"
+  },
+  {
+   "id": 13,
+   "text": "（空格 13）請選出最適當的選項。",
+   "options": {
+    "A": "during",
+    "B": "before",
+    "C": "until",
+    "D": "except"
+   },
+   "answer": "C",
+   "steps": [
+    "not ... until ...＝直到……才……。the movement did not explode in popularity until the 2000s（直到 2000 年代才爆紅），用 until。during、before、except 皆不能與否定句組成此語意。"
+   ],
+   "final": "答案：(C) until",
+   "passageId": "p11_15"
+  },
+  {
+   "id": 14,
+   "text": "（空格 14）請選出最適當的選項。",
+   "options": {
+    "A": "as well",
+    "B": "in doubt",
+    "C": "by accident",
+    "D": "at most"
+   },
+   "answer": "A",
+   "steps": [
+    "it has its drawbacks as well：它「也」有缺點。as well＝也。in doubt（懷疑）、by accident（意外）、at most（至多）皆不合。"
+   ],
+   "final": "答案：(A) as well",
+   "passageId": "p11_15"
+  },
+  {
+   "id": 15,
+   "text": "（空格 15）請選出最適當的選項。",
+   "options": {
+    "A": "promote the sales",
+    "B": "set an example",
+    "C": "keep the record",
+    "D": "make a profit"
+   },
+   "answer": "D",
+   "steps": [
+    "前句說在地小農場飼養牛、豬、魚成本很高，所以後面「許多農場餐飲業者必須提高售價」，目的是 make a profit（獲利）。To make a profit, many farm-to-table operations have to offer their food at a higher price.（為了獲利，許多業者必須把價格訂得較高。）其他選項（促銷、樹立榜樣、保持紀錄）與「提高售價」的目的不合。"
+   ],
+   "final": "答案：(D) make a profit",
+   "passageId": "p11_15"
+  },
+  {
+   "id": 16,
+   "text": "（空格 16）請選出最適當的選項。",
+   "options": {
+    "A": "challenges",
+    "B": "cautions",
+    "C": "theories",
+    "D": "reforms"
+   },
+   "answer": "C",
+   "steps": [
+    "There are many theories for why these differences exist.（有許多理論解釋這些差異為何存在。）下文提到研究與證據，故用 theories。challenges、cautions、reforms 皆不合。"
+   ],
+   "final": "答案：(C) theories",
+   "passageId": "p16_20"
+  },
+  {
+   "id": 17,
+   "text": "（空格 17）請選出最適當的選項。",
+   "options": {
+    "A": "document",
+    "B": "documents",
+    "C": "to document",
+    "D": "documenting"
+   },
+   "answer": "B",
+   "steps": [
+    "a growing body of work 為主詞（單數，body），後面 links 是受詞，空格為述語動詞，需第三人稱單數現在式 documents（記錄、以文獻證明）。document 為原形，to document、documenting 不能作為主要動詞。"
+   ],
+   "final": "答案：(B) documents",
+   "passageId": "p16_20"
+  },
+  {
+   "id": 18,
+   "text": "（空格 18）請選出最適當的選項。",
+   "options": {
+    "A": "in terms of",
+    "B": "by no means",
+    "C": "for fear of",
+    "D": "in the meanwhile"
+   },
+   "answer": "A",
+   "steps": [
+    "humans have experienced different environments in terms of features like ...（就……方面而言）。by no means（絕不）、for fear of（唯恐）、in the meanwhile（同時）語意不合。"
+   ],
+   "final": "答案：(A) in terms of",
+   "passageId": "p16_20"
+  },
+  {
+   "id": 19,
+   "text": "（空格 19）請選出最適當的選項。",
+   "options": {
+    "A": "order",
+    "B": "unite",
+    "C": "exhibit",
+    "D": "afford"
+   },
+   "answer": "C",
+   "steps": [
+    "humans may exhibit different traits under different environmental conditions：在不同環境條件下會「展現」不同特質，用 exhibit。order（命令）、unite（聯合）、afford（負擔得起）不合。"
+   ],
+   "final": "答案：(C) exhibit",
+   "passageId": "p16_20"
+  },
+  {
+   "id": 20,
+   "text": "（空格 20）請選出最適當的選項。",
+   "options": {
+    "A": "out of context",
+    "B": "nowhere to be found",
+    "C": "by contrast",
+    "D": "at least in part"
+   },
+   "answer": "D",
+   "steps": [
+    "But, at least in part, the evidence has shown that environments shape cultures.：前文說生態不是唯一原因，所以證據顯示環境「至少有部分」形塑文化。out of context（斷章取義）、nowhere to be found（找不到）、by contrast（相比之下）都不合。"
+   ],
+   "final": "答案：(D) at least in part",
+   "passageId": "p16_20"
+  },
+  {
+   "id": 21,
+   "text": "What is the passage mainly about?",
+   "options": {
+    "A": "Causes of flooding in UAE.",
+    "B": "A geographic approach to flood study.",
+    "C": "Using news reports for flood risk detection.",
+    "D": "Describing the procedure of preparing for floods."
+   },
+   "answer": "C",
+   "steps": [
+    "全文談科學家用地方報紙的水災報導，驗證洪水風險地圖並評估風險，主旨是 (C)「利用新聞報導偵測（評估）水災風險」。(A)只談成因、(B)地理方法並非重點、(D)準備洪災程序不是主旨。"
+   ],
+   "final": "答案：(C) Using news reports for flood risk detection.",
+   "passageId": "p21_25"
+  },
+  {
+   "id": 22,
+   "text": "What does “<b>flash floods</b>” mean in the second paragraph?",
+   "options": {
+    "A": "Floods accompanied by lightning and thunder.",
+    "B": "Floods that overflow river banks.",
+    "C": "Uncontrolled urban flooding.",
+    "D": "Sudden and severe floods."
+   },
+   "answer": "D",
+   "steps": [
+    "第二段說 flash floods「使城市靠近山麓而更嚴重，短時間內造成人員傷亡與財損」，可知是突發且嚴重的洪水，選 (D)。"
+   ],
+   "final": "答案：(D) Sudden and severe floods.",
+   "passageId": "p21_25"
+  },
+  {
+   "id": 23,
+   "text": "What did Professor Yagoub’s team do in their project?",
+   "options": {
+    "A": "They confirmed the accuracy of their model.",
+    "B": "They improved the performance of the Java program.",
+    "C": "They developed a system for the city to drain off water.",
+    "D": "They generated a map for the reconstruction of Fujairah."
+   },
+   "answer": "A",
+   "steps": [
+    "第二、三段說團隊以報紙紀錄檢驗（check）他們的洪災風險模型，發現 84% 的報導水災位在高到極高風險區，確認模型的準確性，選 (A)。(B)沒有改進程式；(C)排水系統、(D)重建地圖文中皆未提及。"
+   ],
+   "final": "答案：(A) They confirmed the accuracy of their model.",
+   "passageId": "p21_25"
+  },
+  {
+   "id": 24,
+   "text": "Which of the following is <b>NOT</b> mentioned as a factor investigated by Yagoub?",
+   "options": {
+    "A": "Time.",
+    "B": "Place.",
+    "C": "Budget.",
+    "D": "Damage."
+   },
+   "answer": "C",
+   "steps": [
+    "第三段說團隊蒐集各次水災的概略地點（place）、日期（time）與損害（damage），沒有提到預算（budget），選 (C)。"
+   ],
+   "final": "答案：(C) Budget.",
+   "passageId": "p21_25"
+  },
+  {
+   "id": 25,
+   "text": "What may be inferred from the last paragraph?",
+   "options": {
+    "A": "Flooding is regularly monitored in Fujairah.",
+    "B": "It is a challenge to select key words for the search.",
+    "C": "Both public and private organizations should share equal responsibility.",
+    "D": "Reported floods and predicted high-risk areas in Fujairah are highly correlated."
+   },
+   "answer": "D",
+   "steps": [
+    "最後一段說 84% 的報導水災位於高到極高風險區，可推論「報導的水災與預測的高風險區高度相關」，選 (D)。(A)文中說有些地區沒有監測；(B)挑選關鍵字是否困難文中未談；(C)共同分擔責任文中未提。"
+   ],
+   "final": "答案：(D) Reported floods and predicted high-risk areas in Fujairah are highly correlated.",
+   "passageId": "p21_25"
+  }
+ ],
+ "passages": {
+  "p11_15": {
+   "title": "11-15 題組",
+   "html": "Farm to Table can be defined as a social movement where restaurants get their ingredients from local farms. The roots of the farm-to-table trend stretch back to the 1960s and ’70s when Americans became increasingly dissatisfied with ＿＿(11)＿＿ foods that they found bland. One of the first farm-to-table restaurants that opened up was Chez Panisse in Berkeley, California in 1971. Chez Panisse used produce from local organic farms ＿＿(12)＿＿ it was more flavorful and fresh. Chez Panisse became very successful, and the farm-to-table movement began to grow steadily during the last few decades of the 20th century. But the movement did not explode in popularity in the U.S. ＿＿(13)＿＿ the 2000s when farm-to-table places started to open up in other cities.<br>The farm-to-table movement is now one of the fastest-growing food trends, but it has its drawbacks ＿＿(14)＿＿. One of them is the high cost. Cows, pigs, and fish are expensive to raise on local small-scale farms. To ＿＿(15)＿＿, many farm-to-table operations have to offer their food at a higher price. While this may not be an issue in larger cities like New York City, the price may put off customers in smaller towns or rural settings."
+  },
+  "p16_20": {
+   "title": "16-20 題組",
+   "html": "Since ancient times, people have wondered why people in different parts of the world have different customs, rules, habits, beliefs, and psychological tendencies. Where do such cultural differences come from? There are many ＿＿(16)＿＿ for why these differences exist. Among them, a growing body of work ＿＿(17)＿＿ links between specific ecological features and specific cultural patterns, and suggests that ecology may be a key driver of human cultural diversity.<br>Throughout history, humans have experienced different environments ＿＿(18)＿＿ features like infectious disease threat, available natural resources, and climate. It is found that in different ecological conditions, some behaviors are more adaptive to the circumstances. These behaviors gradually form particular patterns of cultural responses shared by the people living in the environment. We can, then, expect that humans may ＿＿(19)＿＿ different traits under different environmental conditions as a result of mechanisms that have evolved to be sensitive to environmental changes. On the other hand, two communities thousands of miles away from each other may share some practices because of similarity in their environments. The Sherpas in the Himalayas or the Swiss in the Alps, for example, have developed similar skills for living in high altitudes. Of course, ecology is not the only reason people around the world think and behave differently or similarly. But, ＿＿(20)＿＿, the evidence has shown that environments shape cultures."
+  },
+  "p21_25": {
+   "title": "21-25 題組",
+   "html": "When figuring out flood risk, it’s important to collect data on past flooding events. In some areas, detailed records of rainfall and stream gauges are available. But in regions that are dry or scarcely monitored, this critical information is missing. In areas without flood monitoring, local newspapers are excellent historical documents for scientists to make better risk predications. Areas that have experienced flooding likely have an accompanying local news story reporting the event, including what particular areas were flooded and the extent of damage. Researchers have now used these newspaper records to act as a validation for flood risk maps.<br>Mohamed Yagoub, Professor of Geographic Information Systems in the United Arab Emirates (UAE), and his team generated a flood risk map for the area surrounding Fujairah, capital of the Fujairah emirate in the UAE. In the dry UAE, flooding might not spring to mind as a regular event. But <b>flash floods</b> did occur in the UAE and were made worse by the closeness of cities to mountain foothills, causing loss of life and property damage in a short time. About 15% of the land was considered high to very high flood risk zones. Yagoub explained that his team wanted to find out if these high-risk areas had flooded in the past. To check their model, they turned to newspapers. The researchers used five local papers to find records of historical flood events. “Reading many newspaper reports and scanning them for flood impact is a challenge,” said Yagoub. “To automate this process, a Java program was developed to read the document files and extract important flood damage information.”<br>Using the program, the team searched for words such as Fujairah, flood, evacuate, and water. From there, they gathered information on individual flooding events, including the general location, date, and what sort of damages occurred. The team overlaid the historical events recorded in newspaper articles on the map of potential flood zones to compare. They found that 84% of the reported floods were in high to very high flood risk zones. Yagoub said that the flood-prone area maps are a valuable database to share with government and nongovernment agencies for flood risk studies."
+  }
+ }
+}

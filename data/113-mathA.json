@@ -1,0 +1,357 @@
+{
+ "examInfo": {
+  "year": "113",
+  "subject": "數學A",
+  "code": "A1103",
+  "group": "大學組第二、三、四類組",
+  "title": "113學年度身心障礙學生升學大專校院甄試 數學A",
+  "pointsPerQuestion": 5
+ },
+ "questions": [
+  {
+   "id": 1,
+   "text": "坐標平面上，設 <i>a</i>,<i>b</i> 為實數，已知函數 <i>y</i>=<i>x</i><sup>2</sup>+<i>a</i><i>x</i>+<i>b</i> 圖形的頂點坐標為 (3,2)，試求 <i>a</i>+<i>b</i> 的值為何？",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "5",
+    "D": "6"
+   },
+   "answer": "C",
+   "steps": [
+    "頂點為 (3,2)，所以 y = (x−3)² + 2 = x² − 6x + 11。",
+    "對照 y = x² + ax + b，得 a = −6、b = 11，所以 a + b = 5。"
+   ],
+   "final": "答案：(C) 5"
+  },
+  {
+   "id": 2,
+   "text": "某老師在統計全班 20 人的小考成績後，發現有 10 人的分數範圍在 50 分至 59 分之間；其餘 10 人的分數則介於 80 分至 90 分。老師想要調整分數，讓標準差變小。下列選項中，試問哪一個選項的調整方式所得到成績的標準差最小？",
+   "options": {
+    "A": "全班分數都加10分",
+    "B": "低於60分的分數都加10分，其餘分數不變",
+    "C": "高於60分的分數都加10分，其餘分數不變",
+    "D": "低於60分的分數都加10分，高於60分的分數都加5分"
+   },
+   "answer": "B",
+   "steps": [
+    "標準差反映資料的離散程度。全班同加一個數（A），標準差不變。",
+    "原本低分群（50–59）與高分群（80–90）相距約 30 分。(C) 高分群再加 10 分，距離變大，標準差變大；(B) 低分群加 10 分，兩群距離縮小 10 分；(D) 低分群加 10 分、高分群加 5 分，兩群距離只縮小 5 分。",
+    "兩群的內部離散不變，距離縮得越多標準差越小，所以 (B) 最小。"
+   ],
+   "final": "答案：(B) 低於60分的分數都加10分，其餘分數不變"
+  },
+  {
+   "id": 3,
+   "text": "某食品的配方使用 100 克的 A 原料與 600 克的 B 原料兩種。但生產過程中，此食品的這兩種原料的重量各自最多有 ±20% 的誤差。令 <i>x</i> 是 A 原料重量占此食品重量的比例，試求 <i>x</i> 的最大可能範圍。",
+   "options": {
+    "A": "10% ≤ <i>x</i> ≤ 20%",
+    "B": "11% ≤ <i>x</i> ≤ 17%",
+    "C": "12% ≤ <i>x</i> ≤ 16%",
+    "D": "5% ≤ <i>x</i> ≤ 25%"
+   },
+   "answer": "A",
+   "steps": [
+    "A 原料重量在 80～120 克，B 原料重量在 480～720 克。",
+    "x = A ÷ (A+B)：x 最小時取 A 最小、B 最大：80 ÷ (80+720) = 10%；x 最大時取 A 最大、B 最小：120 ÷ (120+480) = 20%。",
+    "所以 10% ≤ x ≤ 20%。"
+   ],
+   "final": "答案：(A) 10% ≤ x ≤ 20%"
+  },
+  {
+   "id": 4,
+   "text": "設 <i>a</i>,<i>b</i> 為相異正實數且都不等於 1。已知 log<sub><i>a</i></sub><i>b</i>, log<sub><i>b</i></sub><i>a</i>, <i>c</i> 為等比數列，試選出 <i>c</i> 的選項。",
+   "options": {
+    "A": "(log<sub><i>a</i></sub><i>b</i>)<sup>2</sup>",
+    "B": "(log<sub><i>b</i></sub><i>a</i>)<sup>2</sup>",
+    "C": "(log<sub><i>a</i></sub><i>b</i>)<sup>3</sup>",
+    "D": "(log<sub><i>b</i></sub><i>a</i>)<sup>3</sup>"
+   },
+   "answer": "D",
+   "steps": [
+    "令 t = log_a b，則 log_b a = 1/t。",
+    "等比數列 t、1/t、c 的公比為 (1/t) ÷ t = 1/t²，故 c = (1/t)·(1/t²) = 1/t³ = (log_b a)³。"
+   ],
+   "final": "答案：(D) (logba)3"
+  },
+  {
+   "id": 5,
+   "text": "某一抽獎遊戲規則如下：箱中有 2 個紅球與 1 個白球。每次隨機抽取一球，記錄球的顏色並放回。連續抽取四次，若前兩次球的顏色相同或後兩次球的顏色相異，就可得獎。若每個球被抽到的機率均相同，試選出得獎的機率為何？",
+   "options": {
+    "A": "<span class='frac small'><span class='num'>45</span><span class='den'>81</span></span>",
+    "B": "<span class='frac small'><span class='num'>56</span><span class='den'>81</span></span>",
+    "C": "<span class='frac small'><span class='num'>61</span><span class='den'>81</span></span>",
+    "D": "1"
+   },
+   "answer": "C",
+   "steps": [
+    "每次抽到紅球的機率是 2/3，白球 1/3。",
+    "前兩次顏色相同的機率 = (2/3)² + (1/3)² = 5/9；後兩次顏色相異的機率 = 2·(2/3)(1/3) = 4/9。",
+    "前兩次與後兩次的抽球互相獨立。用「兩者都沒發生」的補集：(1 − 5/9)(1 − 4/9) = (4/9)(5/9) = 20/81。",
+    "得獎機率 = 1 − 20/81 = 61/81。"
+   ],
+   "final": "答案：(C) 6181"
+  },
+  {
+   "id": 6,
+   "text": "已知實數數列 ⟨<i>a</i><sub><i>n</i></sub>⟩ 為 100 項的等差數列，且 <i>a</i><sub>1</sub> &gt; <i>a</i><sub>100</sub>。下列選項所形成的數列 ⟨<i>b</i><sub><i>n</i></sub>⟩ 中，試問哪一個是等差數列且滿足 <i>b</i><sub>1</sub> &lt; <i>b</i><sub>100</sub>？",
+   "options": {
+    "A": "<i>b</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i></sub> − 3",
+    "B": "<i>b</i><sub><i>n</i></sub> = −<i>a</i><sub><i>n</i></sub> − <i>n</i>",
+    "C": "<i>b</i><sub><i>n</i></sub> = −<i>a</i><sub>101−<i>n</i></sub>",
+    "D": "<i>b</i><sub><i>n</i></sub> = −|<i>a</i><sub><i>n</i></sub>|"
+   },
+   "answer": "B",
+   "steps": [
+    "設 a_n 的公差為 d，因為 a₁ > a₁₀₀，所以 d < 0。",
+    "(A) b_n = a_n − 3，公差 d < 0，b₁ > b₁₀₀，不符；(C) b_n = −a_{101−n}，相鄰兩項相差 d < 0，仍是遞減，b₁ > b₁₀₀，不符；(D) b_n = −|a_n|，當 a_n 由正變負時不是等差數列。",
+    "(B) b_n = −a_n − n 是等差數列，公差為 −d − 1，要 b₁ < b₁₀₀ 必須 d < −1；但題目只知 d < 0（例如 d = −1/2 時 b₁ > b₁₀₀），所以 (B) 不一定成立。",
+    "四個選項沒有一個一定正確。大考中心原公布答案為 (B)，113 年 4 月 26 日更正為「無標準答案」。"
+   ],
+   "final": "答案：無標準答案（原公布答案 B，113 年 4 月 26 日更正為無標準答案）",
+   "noStandard": true,
+   "badge": "無標準"
+  },
+  {
+   "id": 7,
+   "text": "餐廳提供三種套餐。某甲到此餐廳用餐兩天，每天的早、晚餐都從這三種套餐中擇一用餐，但當天早、晚的套餐必須不同，而且兩天內三種套餐都有選擇到。試問某甲這兩天的早、晚共 4 餐總共有多少種選擇方式？",
+   "options": {
+    "A": "12",
+    "B": "24",
+    "C": "30",
+    "D": "36"
+   },
+   "answer": "B",
+   "steps": [
+    "每天早、晚的套餐不同，所以每天有 3×2 = 6 種選法，兩天共 6×6 = 36 種。",
+    "扣除兩天只用到兩種套餐的情形：先選出用到的兩種套餐（3 種），每天早晚順序各有 2 種：3×2×2 = 12 種。",
+    "三種套餐都有選到的方法數 = 36 − 12 = 24。"
+   ],
+   "final": "答案：(B) 24"
+  },
+  {
+   "id": 8,
+   "text": "已知鈍角三角形 <i>ABC</i> 中，∠<i>A</i> 為鈍角、<span style='text-decoration:overline'><i>AB</i></span> = 5、<span style='text-decoration:overline'><i>AC</i></span> = 10，且三角形面積為 20。試問向量內積 <span style='position:relative;display:inline-block'><i>AB</i><span style='position:absolute;left:0;right:0;top:-.62em;text-align:center;font-size:.75em;line-height:1'>→</span></span> · <span style='position:relative;display:inline-block'><i>AC</i><span style='position:absolute;left:0;right:0;top:-.62em;text-align:center;font-size:.75em;line-height:1'>→</span></span> 的值為何？",
+   "options": {
+    "A": "−40",
+    "B": "−30",
+    "C": "30",
+    "D": "40"
+   },
+   "answer": "B",
+   "steps": [
+    "面積 = (1/2)·5·10·sin A = 25 sin A = 20，所以 sin A = 4/5。",
+    "A 為鈍角，cos A = −3/5。",
+    "AB·AC（向量內積）= 5·10·cos A = 50·(−3/5) = −30。"
+   ],
+   "final": "答案：(B) −30"
+  },
+  {
+   "id": 9,
+   "text": "考慮 4 個元為 −1、2、3、4 的所有二階方陣 <i>A</i> 中，方陣 2<i>A</i> 的行列式值最小為哪個選項？",
+   "options": {
+    "A": "−28",
+    "B": "−40",
+    "C": "−56",
+    "D": "−224"
+   },
+   "answer": "C",
+   "steps": [
+    "det(2A) = 2²·det A = 4 det A，所以要使 det(2A) 最小，就要使 det A = ad − bc 最小。",
+    "四個元 −1、2、3、4 各用一次，要 ad 小、bc 大：",
+    "bc = 3×4 = 12、ad = −1×2 = −2 → ad − bc = −14（其他配法如 bc=2×4=8、ad=−3 → −11；bc=2×3=6、ad=−4 → −10 都較大）。",
+    "所以 det A 最小為 −14，det(2A) 最小為 4×(−14) = −56。"
+   ],
+   "final": "答案：(C) −56"
+  },
+  {
+   "id": 10,
+   "text": "坐標平面上有三角形 <i>ABC</i>，其頂點分別為 <i>A</i>(0,0)，<i>B</i>(5,0)，且 <i>C</i> 點在 <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 64 的圖形上。已知 cos∠<i>BAC</i> = <span class='frac small'><span class='num'>1</span><span class='den'>2</span></span>，試求 cos∠<i>ABC</i> 的值為何？",
+   "options": {
+    "A": "<span class='frac small'><span class='num'>1</span><span class='den'>7</span></span>",
+    "B": "<span class='frac small'><span class='num'>1</span><span class='den'>2</span></span>",
+    "C": "<span class='frac small'><span class='num'>3</span><span class='den'>5</span></span>",
+    "D": "<span class='frac small'><span class='num'>√<span style='border-top:1px solid;padding:0 1px'>3</span></span><span class='den'>2</span></span>"
+   },
+   "answer": "A",
+   "steps": [
+    "C 在圓 x² + y² = 64 上，所以 AC = 8；又 AB = 5，cos∠BAC = 1/2。",
+    "由餘弦定理：BC² = 5² + 8² − 2·5·8·(1/2) = 25 + 64 − 40 = 49，所以 BC = 7。",
+    "cos∠ABC = (AB² + BC² − AC²)/(2·AB·BC) = (25 + 49 − 64)/(2·5·7) = 10/70 = 1/7。"
+   ],
+   "final": "答案：(A) 17"
+  },
+  {
+   "id": 11,
+   "text": "已知 <span class='matrix'><span class='bracket'>[</span><span class='mgrid c2'><span><i>a</i></span><span><i>b</i></span><span>−<i>b</i></span><span><i>a</i></span></span><span class='bracket'>]</span></span> 為逆時針旋轉 <i>θ</i> 的矩陣，試問逆時針旋轉 −2<i>θ</i> 的矩陣為何？",
+   "options": {
+    "A": "<span class='matrix'><span class='bracket'>[</span><span class='mgrid c2'><span>−2<i>a</i></span><span>2<i>b</i></span><span>−2<i>b</i></span><span>−2<i>a</i></span></span><span class='bracket'>]</span></span>",
+    "B": "<span class='matrix'><span class='bracket'>[</span><span class='mgrid c2'><span>2<i>a</i></span><span>−2<i>b</i></span><span>2<i>b</i></span><span>2<i>a</i></span></span><span class='bracket'>]</span></span>",
+    "C": "<span class='matrix'><span class='bracket'>[</span><span class='mgrid c2'><span>−(<i>a</i><sup>2</sup>−<i>b</i><sup>2</sup>)</span><span>2<i>a</i><i>b</i></span><span>−2<i>a</i><i>b</i></span><span>−(<i>a</i><sup>2</sup>−<i>b</i><sup>2</sup>)</span></span><span class='bracket'>]</span></span>",
+    "D": "<span class='matrix'><span class='bracket'>[</span><span class='mgrid c2'><span><i>a</i><sup>2</sup>−<i>b</i><sup>2</sup></span><span>−2<i>a</i><i>b</i></span><span>2<i>a</i><i>b</i></span><span><i>a</i><sup>2</sup>−<i>b</i><sup>2</sup></span></span><span class='bracket'>]</span></span>"
+   },
+   "answer": "D",
+   "steps": [
+    "設旋轉 θ 的矩陣為 [[cos θ, −sin θ],[sin θ, cos θ]]，題目給的矩陣 [[a, b],[−b, a]]，所以 cos θ = a，sin θ = −b。",
+    "旋轉 −2θ 的矩陣是 [[cos 2θ, sin 2θ],[−sin 2θ, cos 2θ]]。",
+    "cos 2θ = cos²θ − sin²θ = a² − b²；sin 2θ = 2 sin θ cos θ = −2ab。",
+    "所以矩陣為 [[a² − b², −2ab],[2ab, a² − b²]]，即選項 (D)。"
+   ],
+   "final": "答案：(D) [a2−b2−2ab2aba2−b2]"
+  },
+  {
+   "id": 12,
+   "text": "考慮等腰三角形 <i>ABC</i>，其中 <span style='text-decoration:overline'><i>AB</i></span> = <span style='text-decoration:overline'><i>AC</i></span> 且 ∠<i>B</i> = <span class='frac small'><span class='num'><i>π</i></span><span class='den'>11</span></span>。令 <i>D</i> 為直線 <i>AB</i> 上一點使得直線 <i>CD</i> 與直線 <i>AB</i> 垂直。試問三角形 <i>ADC</i> 面積除以三角形 <i>ABC</i> 面積的值 <span class='frac small'><span class='num'>Δ<i>ADC</i></span><span class='den'>Δ<i>ABC</i></span></span> 等於下列哪一個選項？",
+   "options": {
+    "A": "cos<span class='frac small'><span class='num'><i>π</i></span><span class='den'>11</span></span>",
+    "B": "sin<span class='frac small'><span class='num'><i>π</i></span><span class='den'>11</span></span>",
+    "C": "cos<span class='frac small'><span class='num'>2<i>π</i></span><span class='den'>11</span></span>",
+    "D": "sin<span class='frac small'><span class='num'>2<i>π</i></span><span class='den'>11</span></span>"
+   },
+   "answer": "C",
+   "steps": [
+    "AB = AC，∠B = π/11，所以 ∠C = π/11、∠A = π − 2π/11 = 9π/11（鈍角）。",
+    "CD ⊥ AB，D 在 BA 的延長線上；直角三角形 ADC 中，∠DAC = π − 9π/11 = 2π/11。",
+    "兩三角形以 CD 為共同高，面積比 = AD/AB。因為 AB = AC，AD/AB = AD/AC = cos∠DAC = cos(2π/11)。"
+   ],
+   "final": "答案：(C) cos2π11"
+  },
+  {
+   "id": 13,
+   "text": "坐標空間中，有一直線 <i>L</i> 通過點 (1,1,1) 且與平面 <i>x</i>+<i>y</i>=1 與 <i>x</i>+<i>z</i>=3 均不相交。設 <i>t</i> 為實數，試問哪一個選項可表示直線 <i>L</i> 上每一個點的坐標？",
+   "options": {
+    "A": "(<i>t</i>−1, <i>t</i>−1, <i>t</i>−1)",
+    "B": "(−<i>t</i>+1, −<i>t</i>+1, −<i>t</i>+1)",
+    "C": "(<i>t</i>−1, −<i>t</i>−1, −<i>t</i>−1)",
+    "D": "(−<i>t</i>+1, <i>t</i>+1, <i>t</i>+1)"
+   },
+   "answer": "D",
+   "steps": [
+    "L 與兩平面均不相交，即 L 與兩平面平行，方向向量垂直於兩平面的法向量 (1,1,0) 與 (1,0,1)。",
+    "方向向量 = (1,1,0)×(1,0,1) = (1,−1,−1)，與 (−1,1,1) 平行。",
+    "通過 (1,1,1)，所以 L：(1−t, 1+t, 1+t)，即選項 (D)。"
+   ],
+   "final": "答案：(D) (−t+1, t+1, t+1)"
+  },
+  {
+   "id": 14,
+   "text": "坐標平面上有一圓 <i>C</i>，其圓心在直線 <i>y</i>=<i>a</i><i>x</i> 上，其中 <i>a</i> &gt; 0。已知 <i>C</i> 與 <i>x</i> 軸相切，也與直線 <i>y</i>=−<i>a</i><i>x</i> 相切。試求 <i>a</i> 值為何？",
+   "options": {
+    "A": "1",
+    "B": "√<span style='border-top:1px solid;padding:0 1px'>2</span>",
+    "C": "√<span style='border-top:1px solid;padding:0 1px'>3</span>",
+    "D": "2"
+   },
+   "answer": "C",
+   "steps": [
+    "圓心 (h, ah)（h > 0），與 x 軸相切，所以半徑 r = ah。",
+    "圓心到直線 ax + y = 0 的距離 = |ah + ah|/√(a²+1) = 2ah/√(a²+1)，等於半徑 ah。",
+    "所以 2/√(a²+1) = 1，a² + 1 = 4，a = √3（a > 0）。"
+   ],
+   "final": "答案：(C) √3"
+  },
+  {
+   "id": 15,
+   "text": "坐標空間中有三點 <i>A,B,C</i>。已知向量內積 <span style='position:relative;display:inline-block'><i>AB</i><span style='position:absolute;left:0;right:0;top:-.62em;text-align:center;font-size:.75em;line-height:1'>→</span></span> · <span style='position:relative;display:inline-block'><i>AC</i><span style='position:absolute;left:0;right:0;top:-.62em;text-align:center;font-size:.75em;line-height:1'>→</span></span> = −5 且外積 <span style='position:relative;display:inline-block'><i>AB</i><span style='position:absolute;left:0;right:0;top:-.62em;text-align:center;font-size:.75em;line-height:1'>→</span></span> × <span style='position:relative;display:inline-block'><i>AC</i><span style='position:absolute;left:0;right:0;top:-.62em;text-align:center;font-size:.75em;line-height:1'>→</span></span> = (−2,4,2)。試求 <span style='text-decoration:overline'><i>AB</i></span> 線段長與 <span style='text-decoration:overline'><i>AC</i></span> 線段長之積。",
+   "options": {
+    "A": "2√<span style='border-top:1px solid;padding:0 1px'>6</span>",
+    "B": "5",
+    "C": "√<span style='border-top:1px solid;padding:0 1px'>35</span>",
+    "D": "7"
+   },
+   "answer": "D",
+   "steps": [
+    "設 |AB| = p、|AC| = q，夾角 θ。內積 = pq cos θ = −5；外積長 = pq sin θ = |(−2,4,2)| = √(4+16+4) = √24。",
+    "(pq)² = (pq cos θ)² + (pq sin θ)² = 25 + 24 = 49，所以 pq = 7。"
+   ],
+   "final": "答案：(D) 7"
+  },
+  {
+   "id": 16,
+   "text": "已知 (<i>x</i>, <i>y</i>, <i>z</i>) = (0, 2, 3) 以及 (<i>x</i>, <i>y</i>, <i>z</i>) = (−1, −2, 3) 皆為實係數三元一次聯立方程式 <span class=\"eqblock\"><i>a</i><sub>1</sub><i>x</i> + <i>b</i><i>y</i> + <i>c</i><i>z</i> = <i>r</i><br><i>a</i><sub>2</sub><i>y</i> + <i>a</i><sub>3</sub><i>z</i> = <i>s</i><br><i>a</i><sub>4</sub><i>z</i> = <i>t</i></span> 的解。試問 <i>a</i><sub>1</sub>、<i>a</i><sub>2</sub>、<i>a</i><sub>3</sub>、<i>a</i><sub>4</sub> 這四個數中，哪一個的值一定是 0？",
+   "options": {
+    "A": "<i>a</i><sub>1</sub>",
+    "B": "<i>a</i><sub>2</sub>",
+    "C": "<i>a</i><sub>3</sub>",
+    "D": "<i>a</i><sub>4</sub>"
+   },
+   "answer": "B",
+   "steps": [
+    "兩組解代入第一式相減，得 a₁(0−(−1)) + b(2−(−2)) + c(3−3) = 0，即 a₁ + 4b = 0。",
+    "代入第二式相減：a₂(2−(−2)) + a₃(3−3) = 0，得 4a₂ = 0，所以 a₂ = 0。",
+    "第三式兩解 z 相同，無法得出 a₄ 的值；a₁、a₃ 也無法確定。所以一定是 0 的是 a₂。"
+   ],
+   "final": "答案：(B) a2"
+  },
+  {
+   "id": 17,
+   "text": "已知實係數三次多項式 <i>f</i>(<i>x</i>) 除以 <i>x</i><sup>2</sup> − 3<i>x</i> + 2 的餘式和 <i>f</i>(<i>x</i>) 除以 <i>x</i> − 3 的餘式相同。試選出坐標平面上函數圖形 <i>y</i> = <i>f</i>(<i>x</i>) 對稱中心的 <i>x</i> 坐標。",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "answer": "B",
+   "steps": [
+    "設 f(x) 除以 (x−1)(x−2) 的餘式為 px + q，除以 x−3 的餘式是常數 f(3)。兩者相同，所以 p = 0，餘式為常數 c = f(3)。",
+    "因此 f(1) = f(2) = f(3) = c，即 f(x) − c 有三根 1、2、3，f(x) = k(x−1)(x−2)(x−3) + c。",
+    "三次函數圖形的對稱中心在三根的中間（反曲點），x = 2。"
+   ],
+   "final": "答案：(B) 2"
+  },
+  {
+   "id": 18,
+   "text": "某商店舉辦集獎活動，每次購物都會送出貼紙，貼紙有三種不同樣式，這三種樣式的貼紙被送出的機率均相同。送出的貼紙會採以下方式兌換折價券：<br>（一）三個不同樣式的貼紙成一組，會兌換成 900 元折價券一張。<br>（二）無法湊成一組的貼紙，每個貼紙會兌換成 30 元折價券一張。<br>例如：集滿四個貼紙且其中三個不同樣式成一組，這四個貼紙全部可兌換 900 元折價券一張及 30 元折價券一張。<br>若集滿五個貼紙且全部兌換折價券，試求折價券總金額的期望值為多少元？",
+   "options": {
+    "A": "500",
+    "B": "550",
+    "C": "600",
+    "D": "650"
+   },
+   "answer": "D",
+   "steps": [
+    "五張貼紙每張三種樣式機率均 1/3。三種樣式都出現（可湊成一組）的機率 = 1 − 3·(2/3)⁵ + 3·(1/3)⁵ = 1 − 96/243 + 3/243 = 150/243。",
+    "5 張貼紙最多只能湊成一組（需要 6 張才有兩組）。",
+    "湊成一組：900 + 2×30 = 960 元，機率 150/243；湊不成組：5×30 = 150 元，機率 93/243。",
+    "期望值 = (960×150 + 150×93)/243 = (144000 + 13950)/243 = 650 元。"
+   ],
+   "final": "答案：(D) 650"
+  },
+  {
+   "id": 19,
+   "text": "若函數 <i>f</i>(<i>x</i>) = 3cos<span class='frac small'><span class='num'><i>x</i></span><span class='den'>2</span></span> − 4sin<span class='frac small'><span class='num'><i>x</i></span><span class='den'>2</span></span> 在 <i>x</i> = <i>θ</i> 有最大值，則 sin<i>θ</i> 的值為何？",
+   "options": {
+    "A": "<span class='frac small'><span class='num'>24</span><span class='den'>25</span></span>",
+    "B": "<span class='frac small'><span class='num'>7</span><span class='den'>25</span></span>",
+    "C": "−<span class='frac small'><span class='num'>7</span><span class='den'>25</span></span>",
+    "D": "−<span class='frac small'><span class='num'>24</span><span class='den'>25</span></span>"
+   },
+   "answer": "D",
+   "steps": [
+    "3cos(x/2) − 4sin(x/2) = 5cos(x/2 + φ)，其中 cos φ = 3/5、sin φ = 4/5。",
+    "最大值發生在 x/2 + φ = 2kπ，所以 θ = −2φ + 4kπ。",
+    "sin θ = sin(−2φ) = −2 sin φ cos φ = −2·(4/5)(3/5) = −24/25。"
+   ],
+   "final": "答案：(D) −2425"
+  },
+  {
+   "id": 20,
+   "text": "坐標空間中，令 <i>E</i> 為通過點 <i>P</i>(4,1,5) 且法向量為 (2,1,−2) 的平面。已知點 <i>P</i> 與點 <i>A</i>(2,2,7)、<i>B</i>(5,−1,7)、<i>C</i>(5,3,7)、<i>D</i>(6,2,7) 的距離皆相同。這四點中，哪一點在平面 <i>E</i> 的投影點距離 <i>P</i> 點最近？",
+   "options": {
+    "A": "點 <i>A</i>",
+    "B": "點 <i>B</i>",
+    "C": "點 <i>C</i>",
+    "D": "點 <i>D</i>"
+   },
+   "answer": "A",
+   "steps": [
+    "P 與 A、B、C、D 的距離都是 3：|PA|² = 4+1+4 = 9，|PB|² = 1+4+4 = 9，|PC|² = 1+4+4 = 9，|PD|² = 4+1+4 = 9。",
+    "法向量 n = (2,1,−2)，|n| = 3。向量 v 在法向量方向的分量 = (v·n)/3，投影點到 P 的距離² = 9 − ((v·n)/3)²。",
+    "PA = (−2,1,2)：v·n = −7，距離² = 9 − 49/9 = 32/9；PB = (1,−2,2)：v·n = −4，距離² = 65/9；PC = (1,2,2)：v·n = 0，距離² = 9；PD = (2,1,2)：v·n = 1，距離² = 80/9。",
+    "32/9 最小，所以是點 A。"
+   ],
+   "final": "答案：(A) 點 A"
+  }
+ ]
+}
