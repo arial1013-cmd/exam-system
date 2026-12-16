@@ -33,8 +33,17 @@ function passageHtml(q, data, shown){
   return h;
 }
 
+/* 官方公布「無標準答案」(noStandard) 或「B 或 C」(accept) 的題目：
+   一般題目不需設定；有設定時，作答頁以此判分，詳解頁以 badge 顯示。 */
+function answerLetters(q){ return q.noStandard ? '' : (q.accept || q.answer || ''); }
+function singleOk(q, sel){
+  if(q.noStandard) return true;
+  return answerLetters(q).split('').indexOf(sel) >= 0;
+}
+
 function badgeText(q){
   const t = qType(q);
+  if(q.badge && t !== 'fill') return q.badge;
   if(t === 'open') return '非選';
   if(t === 'fill') return q.badge || (q.fills||[]).map(function(f){ return f.answer; }).join('、');
   return q.answer;
